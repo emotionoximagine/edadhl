@@ -1,0 +1,147 @@
+---
+
+### [➡️ free trading signals — daily picks](https://t.me/YOURBOT?start=gh_mvp)
+
+# Crypto Grid Bot
+
+A desktop grid bot for spot and futures on Binance, Bybit and OKX. Set a price range, choose how many levels you want, and the app keeps the orders in place while you do something else. It runs locally on Windows and keeps your API keys on your own machine.
+
+[![Release](https://img.shields.io/github/v/release/ObsidianPacker/crypto-grid-bot?color=2ea44f&label=release)](https://github.com/ObsidianPacker/crypto-grid-bot/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/crypto-grid-bot/releases/latest)
+
+## Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [At a glance](#at-a-glance)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Quick start](#quick-start)
+- [Configuration](#configuration)
+- [How the grid works](#how-the-grid-works)
+- [Backtesting](#backtesting)
+- [FAQ](#faq)
+- [Troubleshooting](#troubleshooting)
+- [Roadmap](#roadmap)
+- [License](#license)
+
+## Overview
+
+A grid bot does not try to predict where the price goes. It places a ladder of buy and sell orders around the current price and earns from the small moves between them. That makes it a good fit for markets that move sideways and a poor fit for strong one way trends.
+
+Most grid bots are subscriptions or web apps that stop when you close the tab. This one is a normal Windows program. It stays on while your PC is on, reconnects after a network drop and stores everything in a local folder. No sign up is needed and the app does not phone home.
+
+The bot is built for people who already trade on an exchange and want to automate a range. You keep control of the API key, the range and the size of each order.
+
+## Features
+
+**Trading**
+
+- Spot and futures grids
+- Binance, Bybit and OKX
+- Long, short and neutral grids on futures
+- Take profit and stop loss for the whole grid
+- Auto compounding for spot grids
+- Trailing range that follows the price when it leaves the range
+
+**Control**
+
+- Backtest on up to 12 months of candles
+- Live panel with profit, fees and inventory
+- Pause and resume without closing positions
+- One click close that cancels every order first
+
+**Safety**
+
+- API keys encrypted with a key tied to your Windows user
+- Withdrawals are never requested, read and trade only
+- Order size and max exposure limits
+- Warning when the price leaves the range while the bot was closed
+
+**Alerts**
+
+- Telegram messages on fills, errors and daily summary
+- Desktop notifications
+- Optional sound on stop loss
+
+## At a glance
+
+| Item | Value |
+| --- | --- |
+| Version | 1.2.0 |
+| Released | November 28, 2026 |
+| Platform | Windows 10 and 11, 64 bit |
+| Installer size | 72 MB |
+| License | MIT |
+| Exchanges | Binance, Bybit, OKX |
+| Data folder | `%APPDATA%\CryptoGridBot` |
+
+## Requirements
+
+| Item | Minimum | Recommended |
+| --- | --- | --- |
+| System | Windows 10 64 bit | Windows 11 |
+| CPU | Dual core | Quad core |
+| RAM | 4 GB | 8 GB |
+| Disk | 200 MB free | 1 GB free |
+| Network | Stable connection | Wired or good Wi-Fi |
+| Account | Exchange API key with trading | Read and trade key, no withdrawal |
+
+The API key needs spot or futures trading enabled. Withdrawals can stay off, and it is better if they do.
+
+## Installation
+
+1. Open the [Releases page](https://github.com/nordbyte/crypto-grid-bot/releases/latest).
+2. Download `CryptoGridBot-1.2.0-setup.exe`.
+3. Run the installer and pick a folder. The default is fine.
+4. Start the app from the Start menu.
+
+The app installs per user by default, so admin rights are not required. Settings and logs live in `%APPDATA%\CryptoGridBot`. To remove the app, use Windows Settings and then Apps.
+
+## Quick start
+
+1. Open Settings and paste your API key and secret.
+2. Press Test connection. You should see your balance.
+3. Go to New grid and pick a pair, for example BTC/USDT.
+4. Set a lower and an upper price. The app shows the range on a chart.
+5. Pick the number of levels, for example 20.
+6. Set the order size in quote currency.
+7. Run a backtest, then press Start.
+
+The default preset is a conservative spot grid on BTC/USDT with 20 levels and a range of 8 percent around the current price. Copy the preset and change the range for other pairs.
+
+## Configuration
+
+| Setting | Default | Notes |
+| --- | --- | --- |
+| Pair | BTC/USDT | Any pair listed on your exchange |
+| Market | Spot | Spot or futures |
+| Lower price | Auto | Bottom of the range |
+| Upper price | Auto | Top of the range |
+| Levels | 20 | 5 to 100 |
+| Order size | 25 USDT | Quote currency per level |
+| Auto compound | Off | Reinvest profit into the grid |
+| Trailing range | Off | Move the range when price breaks out |
+| Max exposure | 30 percent | Stop opening new buys above this |
+| Telegram | Off | Needs a bot token and chat id |
+
+The config file is plain JSON. You can copy it to another PC and keep the same setup.
+
+## How the grid works
+
+The app splits your range into equal levels and places buy orders below the current price and sell orders above it. When a buy fills, it places a sell one level higher. When a sell fills, it places a buy one level lower. Each completed pair of trades earns the gap between levels minus fees.
+
+Profit depends on three things: the width of the range, the number of levels and the fee tier on your exchange. A tight grid earns more per move but pays more fees. A wide grid is safer but slower. The backtest panel lets you compare both before you risk money.
+
+If the price leaves the range, the bot stops placing new orders on that side. With trailing on, it shifts the whole range and keeps working. Without trailing, you decide whether to wait, widen the range or close the grid.
+
+## Backtesting
+
+The backtest uses candles from the exchange, so it matches the pair you plan to trade. Pick a period, press Run and read three numbers: net profit, max drawdown and the number of completed cycles. Fees a
+
+
+
+---
+
+### [➡️ free trading signals — daily picks](https://t.me/YOURBOT?start=gh_mvp)
